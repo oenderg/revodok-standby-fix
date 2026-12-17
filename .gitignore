@@ -1,0 +1,11 @@
+# Firmware dumps and patched images are vendor property: never commit them.
+*.bin
+*.bin.read*
+# Local logs from the research scripts
+*.log
+# Build output
+research/waitwake
+__pycache__/
+*.pyc
+.DS_Store
+.qspacesettings/
